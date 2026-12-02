@@ -294,6 +294,10 @@ body {
   margin-bottom: 18px;
 }
 
+.console-tabs.console-tabs-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
 .console-tab {
   appearance: none;
   border: 0;
@@ -433,6 +437,10 @@ body {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
+}
+
+.products-grid.products-grid-4 {
+  grid-template-columns: repeat(2, 1fr);
 }
 
 .product-card {

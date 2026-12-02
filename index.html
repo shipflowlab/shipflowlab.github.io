@@ -72,7 +72,7 @@
           </div>
           <div class="hero-metrics">
             <div class="metric">
-              <span class="metric-val">3</span>
+              <span class="metric-val">4</span>
               <span class="metric-lbl">Production Systems</span>
             </div>
             <div class="metric-sep"></div>
@@ -90,8 +90,9 @@
 
         <!-- Interactive Live System Switcher -->
         <aside class="hero-console" aria-label="Interactive System Preview">
-          <div class="console-tabs" role="tablist" aria-label="Select ShipFlow System">
+          <div class="console-tabs console-tabs-4" role="tablist" aria-label="Select ShipFlow System">
             <button class="console-tab active" role="tab" aria-selected="true" data-system="ledgermint">LedgerMint</button>
+            <button class="console-tab" role="tab" aria-selected="false" data-system="einvoicemint">E-Invoice Mint</button>
             <button class="console-tab" role="tab" aria-selected="false" data-system="invoiceflow">InvoiceFlow AI</button>
             <button class="console-tab" role="tab" aria-selected="false" data-system="leadpulse">LeadPulse AI</button>
           </div>
@@ -128,7 +129,7 @@
           <p class="section-sub">Every ShipFlow Lab release ships with clean documentation, transparent architecture, and instant deployment.</p>
         </div>
 
-        <div class="products-grid">
+        <div class="products-grid products-grid-4">
           <!-- 1. LedgerMint -->
           <article class="product-card featured reveal">
             <div class="card-header">
@@ -147,6 +148,27 @@
             <div class="card-footer">
               <a href="https://ledgermint.shipflowlab.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Launch Web App &rarr;</a>
               <a href="https://shipflow.gumroad.com/l/ledgermint-pro" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Unlock Pro ($39)</a>
+            </div>
+          </article>
+
+          <!-- 2. E-Invoice Mint -->
+          <article class="product-card featured reveal">
+            <div class="card-header">
+              <span class="pill pill-frost">LOCAL E-INVOICE EXTRACTOR</span>
+              <span class="price-tag">Free &middot; &euro;59 Pro</span>
+            </div>
+            <h3 class="card-title">E-Invoice Mint</h3>
+            <p class="card-copy">
+              Drop 500+ XRechnung, ZUGFeRD, Factur-X &amp; UBL 2.1 e-invoices and export a clean, audit-checked Excel workbook &mdash; 100% locally in your browser.
+            </p>
+            <ul class="card-list">
+              <li><strong>Bulk Batching:</strong> XML &amp; embedded PDF attachments processed in RAM</li>
+              <li><strong>Audit Guard:</strong> Flags duplicates, missing VAT/IBAN fields &amp; math errors</li>
+              <li><strong>Multi-Sheet Excel:</strong> Invoices, Audit Issues, Supplier Summary + CSV &amp; JSON</li>
+            </ul>
+            <div class="card-footer">
+              <a href="https://einvoicemint.shipflowlab.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Launch Web App &rarr;</a>
+              <a href="https://shipflow.gumroad.com/l/einvoice-mint-pro" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Unlock Pro (&euro;59)</a>
             </div>
           </article>
 
@@ -214,7 +236,7 @@
           <div class="pillar-card reveal">
             <span class="pillar-num">02</span>
             <h3>Your Data, Your Stack</h3>
-            <p>LedgerMint parses bank files 100% locally in browser RAM. InvoiceFlow &amp; LeadPulse run directly inside your own n8n, Google Sheets, and Notion &mdash; ShipFlow never stores your data.</p>
+            <p>LedgerMint &amp; E-Invoice Mint parse files 100% locally in browser RAM. InvoiceFlow &amp; LeadPulse run directly inside your own n8n, Google Sheets, and Notion &mdash; ShipFlow never stores your data.</p>
           </div>
           <div class="pillar-card reveal">
             <span class="pillar-num">03</span>
@@ -257,6 +279,7 @@
       </div>
       <div class="footer-links">
         <a href="https://ledgermint.shipflowlab.com" target="_blank" rel="noopener noreferrer">LedgerMint</a>
+        <a href="https://einvoicemint.shipflowlab.com" target="_blank" rel="noopener noreferrer">E-Invoice Mint</a>
         <a href="https://shipflow.gumroad.com/" target="_blank" rel="noopener noreferrer">Gumroad</a>
         <a href="https://x.com/shipflowlab" target="_blank" rel="noopener noreferrer">X (@shipflowlab)</a>
         <a href="https://github.com/shipflowlab" target="_blank" rel="noopener noreferrer">GitHub</a>

@@ -17,6 +17,21 @@
       secondaryText: 'Get Pro ($39)',
       secondaryHref: 'https://shipflow.gumroad.com/l/ledgermint-pro',
     },
+    einvoicemint: {
+      badge: 'LOCAL E-INVOICE APP',
+      price: 'Free / \u20AC59 Pro',
+      title: 'E-Invoice Mint',
+      desc: 'Drop 500+ XRechnung, ZUGFeRD, Factur-X & UBL 2.1 e-invoices and export audit-checked Excel spreadsheets — 100% locally in your browser.',
+      specs: [
+        ['Architecture', '100% Client-Side JS'],
+        ['Standards', 'XRechnung, ZUGFeRD, Factur-X, UBL'],
+        ['Languages', 'EN, DE, FR, ES, AR (RTL)'],
+      ],
+      primaryText: 'Launch Free App \u2192',
+      primaryHref: 'https://einvoicemint.shipflowlab.com',
+      secondaryText: 'Get Pro (\u20AC59)',
+      secondaryHref: 'https://shipflow.gumroad.com/l/einvoice-mint-pro',
+    },
     invoiceflow: {
       badge: 'N8N + SHEETS + NOTION',
       price: 'Free / $69 / $149',
