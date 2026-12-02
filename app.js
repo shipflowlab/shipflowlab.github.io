@@ -9,7 +9,7 @@
       desc: 'Convert confidential bank statements (PDF, MT940 & camt.053 XML) into clean CSV, multi-sheet Excel, QuickBooks, Xero, Sage, and JSON — 100% in your browser RAM with zero cloud uploads.',
       specs: [
         ['Architecture', '100% Client-Side JS'],
-        ['Formats', 'US, CA, EU, UK, TN'],
+        ['Formats', 'US, CA, EU, UK'],
         ['Languages', 'EN, FR, ES, DE, AR (RTL)'],
       ],
       primaryText: 'Launch Free App \u2192',
