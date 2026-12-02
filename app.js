@@ -6,7 +6,7 @@
       badge: 'LOCAL WEB APP',
       price: 'Free / $39 Pro',
       title: 'LedgerMint',
-      desc: 'Convert confidential bank statement PDFs into clean CSV, multi-sheet Excel, QuickBooks, Xero, Sage, and JSON — 100% in your browser RAM with zero cloud uploads.',
+      desc: 'Convert confidential bank statements (PDF, MT940 & camt.053 XML) into clean CSV, multi-sheet Excel, QuickBooks, Xero, Sage, and JSON — 100% in your browser RAM with zero cloud uploads.',
       specs: [
         ['Architecture', '100% Client-Side JS'],
         ['Formats', 'US, CA, EU, UK, TN'],
