@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShipFlow Lab — Private Financial Tools &amp; AI Automation Systems</title>
+  <meta name="description" content="ShipFlow Lab builds privacy-first financial utilities and production AI automation systems. Zero monthly subscriptions. Own your stack." />
+  <link rel="icon" type="image/svg+xml" href="./assets/shipflow-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand" aria-label="ShipFlow Lab Home">
+        <img src="./assets/shipflow-logo.svg" alt="ShipFlow Lab Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">ShipFlow Lab</span>
+          <span class="brand-tag">INDEPENDENT SOFTWARE STUDIO</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Primary Navigation">
+        <a href="#systems" class="nav-link">Systems</a>
+        <a href="#standard" class="nav-link">The Standard</a>
+        <a href="#watch" class="nav-link">Build Logs</a>
+        <a href="https://shipflow.gumroad.com/" target="_blank" rel="noopener noreferrer" class="nav-link">Store</a>
+      </nav>
+
+      <div class="topbar-cta">
+        <a href="https://ledgermint.shipflowlab.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          Launch LedgerMint <span aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Editorial Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            <span>SHIPFLOWLAB.COM &mdash; ZERO SUBSCRIPTIONS</span>
+          </div>
+          <h1 class="hero-title">
+            Private financial tools &amp; <em>AI automation</em>.<br />
+            Built to ship. Priced once.
+          </h1>
+          <p class="hero-sub">
+            We engineer browser-local financial utilities and self-hosted n8n revenue systems for founders, bookkeepers, and agencies tired of SaaS bloat.
+          </p>
+          <div class="hero-actions">
+            <a href="#systems" class="btn btn-primary">Explore Flagship Systems</a>
+            <a href="https://ledgermint.shipflowlab.com" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              Try LedgerMint Free <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-val">3</span>
+              <span class="metric-lbl">Production Systems</span>
+            </div>
+            <div class="metric-sep"></div>
+            <div class="metric">
+              <span class="metric-val">$0/mo</span>
+              <span class="metric-lbl">Recurring SaaS Fees</span>
+            </div>
+            <div class="metric-sep"></div>
+            <div class="metric">
+              <span class="metric-val">100%</span>
+              <span class="metric-lbl">Local &amp; Self-Hosted</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Live System Switcher -->
+        <aside class="hero-console" aria-label="Interactive System Preview">
+          <div class="console-tabs" role="tablist" aria-label="Select ShipFlow System">
+            <button class="console-tab active" role="tab" aria-selected="true" data-system="ledgermint">LedgerMint</button>
+            <button class="console-tab" role="tab" aria-selected="false" data-system="invoiceflow">InvoiceFlow AI</button>
+            <button class="console-tab" role="tab" aria-selected="false" data-system="leadpulse">LeadPulse AI</button>
+          </div>
+
+          <div class="console-body" id="consoleCard">
+            <div class="console-top">
+              <span class="console-badge" id="cBadge">LOCAL WEB APP</span>
+              <span class="console-price" id="cPrice">Free / $39 Pro</span>
+            </div>
+            <h2 class="console-title" id="cTitle">LedgerMint</h2>
+            <p class="console-desc" id="cDesc">
+              Convert confidential bank statement PDFs into clean CSV, multi-sheet Excel, QuickBooks, Xero, Sage, and JSON &mdash; 100% in your browser RAM with zero cloud uploads.
+            </p>
+            <ul class="console-specs" id="cSpecs">
+              <li><span>Architecture</span><strong>100% Client-Side JS</strong></li>
+              <li><span>Formats</span><strong>US, CA, EU, UK, TN</strong></li>
+              <li><span>Languages</span><strong>EN, FR, ES, DE, AR (RTL)</strong></li>
+            </ul>
+            <div class="console-actions">
+              <a id="cPrimary" href="https://ledgermint.shipflowlab.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Launch Free App &rarr;</a>
+              <a id="cSecondary" href="https://shipflow.gumroad.com/l/ledgermint-pro" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Get Pro ($39)</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Flagship Systems -->
+    <section id="systems" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">01 / FLAGSHIP SYSTEMS</span>
+          <h2 class="section-title">Software you buy once and own forever.</h2>
+          <p class="section-sub">Every ShipFlow Lab release ships with clean documentation, transparent architecture, and instant deployment.</p>
+        </div>
+
+        <div class="products-grid">
+          <!-- 1. LedgerMint -->
+          <article class="product-card featured reveal">
+            <div class="card-header">
+              <span class="pill pill-frost">PRIVACY-FIRST WEB APP</span>
+              <span class="price-tag">Free &middot; $39 Pro</span>
+            </div>
+            <h3 class="card-title">LedgerMint</h3>
+            <p class="card-copy">
+              Convert messy bank statement PDFs into clean accounting spreadsheets inside your browser. Zero server uploads, offline-capable, and built for international banks.
+            </p>
+            <ul class="card-list">
+              <li><strong>6 Exports:</strong> Clean CSV, Excel (`.xlsx`), QuickBooks, Xero, Sage &amp; JSON</li>
+              <li><strong>Multi-Region:</strong> US, Canadian, EU/French, UK &amp; Tunisian 3-decimal formats</li>
+              <li><strong>Smart Controls:</strong> 14 categories, custom keyword rules &amp; duplicate guard</li>
+            </ul>
+            <div class="card-footer">
+              <a href="https://ledgermint.shipflowlab.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Launch Web App &rarr;</a>
+              <a href="https://shipflow.gumroad.com/l/ledgermint-pro" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Unlock Pro ($39)</a>
+            </div>
+          </article>
+
+          <!-- 2. InvoiceFlow AI -->
+          <article class="product-card reveal">
+            <div class="card-header">
+              <span class="pill pill-luxe">N8N + SHEETS + NOTION</span>
+              <span class="price-tag">Free &middot; $69 &middot; $149</span>
+            </div>
+            <h3 class="card-title">InvoiceFlow AI</h3>
+            <p class="card-copy">
+              Automated B2B Accounts Receivable engine that monitors overdue invoices, drafts polite context-aware follow-ups, and syncs live cashflow telemetry.
+            </p>
+            <ul class="card-list">
+              <li><strong>3 Tiers:</strong> Free Lite Starter, $69 Pro Suite, $149 Unlimited Agency</li>
+              <li><strong>LUXE Cashflow Sheet:</strong> Live aging buckets &amp; collection KPIs</li>
+              <li><strong>Open Blueprint:</strong> Inspectable n8n workflow &amp; Notion companion</li>
+            </ul>
+            <div class="card-footer tier-links">
+              <a href="https://shipflow.gumroad.com/l/invoiceflow-pro" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Get Pro ($69)</a>
+              <a href="https://shipflow.gumroad.com/l/invoiceflow-lite" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Free Lite</a>
+              <a href="https://shipflow.gumroad.com/l/invoiceflow-agency" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">Agency ($149)</a>
+            </div>
+          </article>
+
+          <!-- 3. LeadPulse AI -->
+          <article class="product-card reveal">
+            <div class="card-header">
+              <span class="pill pill-luxe">N8N + SHEETS + NOTION</span>
+              <span class="price-tag">Free &middot; $69 &middot; $149</span>
+            </div>
+            <h3 class="card-title">LeadPulse AI</h3>
+            <p class="card-copy">
+              Production B2B lead qualification and CRM routing pipeline. Scores inbound prospects automatically, enriches records, and alerts your sales desk in seconds.
+            </p>
+            <ul class="card-list">
+              <li><strong>3 Tiers:</strong> Free Lite Scorer, $69 Pro CRM Suite, $149 Unlimited Agency</li>
+              <li><strong>Zero Lock-In:</strong> Runs on your own n8n instance &amp; Google Sheets</li>
+              <li><strong>Full Source:</strong> GitHub repo included for rapid agency customization</li>
+            </ul>
+            <div class="card-footer tier-links">
+              <a href="https://shipflow.gumroad.com/l/leadpulse-pro" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Get Pro ($69)</a>
+              <a href="https://shipflow.gumroad.com/l/leadpulse-lite" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Free Lite</a>
+              <a href="https://shipflow.gumroad.com/l/leadpulse-agency" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">Agency ($149)</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- The ShipFlow Standard -->
+    <section id="standard" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">02 / THE SHIPFLOW STANDARD</span>
+          <h2 class="section-title">Why founders &amp; agencies switch to ShipFlow Lab.</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card reveal">
+            <span class="pillar-num">01</span>
+            <h3>One-Time Pricing</h3>
+            <p>No $49/month seat taxes for basic utilities. Pay once on Gumroad, receive lifetime updates, and keep your margins.</p>
+          </div>
+          <div class="pillar-card reveal">
+            <span class="pillar-num">02</span>
+            <h3>Zero Cloud Exposure</h3>
+            <p>Sensitive financial PDFs stay in your browser RAM; automation workflows run inside your own n8n and Google Workspace.</p>
+          </div>
+          <div class="pillar-card reveal">
+            <span class="pillar-num">03</span>
+            <h3>Global by Default</h3>
+            <p>Built from day one for international teams &mdash; multi-currency, multi-date formats, and 5 UI languages including Arabic RTL.</p>
+          </div>
+          <div class="pillar-card reveal">
+            <span class="pillar-num">04</span>
+            <h3>Agency-Ready Code</h3>
+            <p>Clean, readable JavaScript and inspectable n8n blueprints backed by public GitHub repositories and video walkthroughs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Watch & Store Band -->
+    <section id="watch" class="section">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div class="cta-band-copy">
+            <span class="section-kicker">03 / BUILD IN PUBLIC</span>
+            <h2>See every system running live before you buy.</h2>
+            <p>Watch real product demos, architecture breakdowns, and automation tutorials on the ShipFlow YouTube channel, or browse all releases on Gumroad.</p>
+          </div>
+          <div class="cta-band-actions">
+            <a href="https://www.youtube.com/@shipflow" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Watch on YouTube (@shipflow)</a>
+            <a href="https://shipflow.gumroad.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Browse Gumroad Store</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/shipflow-logo.svg" alt="" class="footer-logo" />
+        <span><strong>ShipFlow Lab</strong> &mdash; Private Financial Tools &amp; AI Automation</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://ledgermint.shipflowlab.com" target="_blank" rel="noopener noreferrer">LedgerMint</a>
+        <a href="https://shipflow.gumroad.com/" target="_blank" rel="noopener noreferrer">Gumroad</a>
+        <a href="https://github.com/shipflowlab" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.youtube.com/@shipflow" target="_blank" rel="noopener noreferrer">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
