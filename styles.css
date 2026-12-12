@@ -784,3 +784,28 @@ body {
 }
 .sc-live-row strong { color: #34D399; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; }
 .sc-live-row em { font-style: normal; color: #A5B4FC; font-size: 10px; font-weight: 600; }
+
+/* Native Brand Accents for the 6 Product Cards */
+.card-scrapecraft { --c-acc: #818CF8; --c-bg: rgba(93, 95, 239, 0.14); --c-bd: rgba(93, 95, 239, 0.36); }
+.card-ledgermint  { --c-acc: #38BDF8; --c-bg: rgba(56, 189, 248, 0.12); --c-bd: rgba(56, 189, 248, 0.32); }
+.card-einvoice    { --c-acc: #34D399; --c-bg: rgba(16, 185, 129, 0.12); --c-bd: rgba(16, 185, 129, 0.32); }
+.card-sideinvoice { --c-acc: #FBBF24; --c-bg: rgba(245, 158, 11, 0.12); --c-bd: rgba(245, 158, 11, 0.32); }
+.card-invoiceflow { --c-acc: #FB7185; --c-bg: rgba(244, 63, 94, 0.12);  --c-bd: rgba(244, 63, 94, 0.30); }
+.card-leadpulse   { --c-acc: #C084FC; --c-bg: rgba(168, 85, 247, 0.12); --c-bd: rgba(168, 85, 247, 0.30); }
+
+[class*="card-"].product-card {
+  border-color: var(--c-bd);
+  background: linear-gradient(180deg, var(--c-bg) 0%, var(--bg-card) 46%);
+}
+[class*="card-"].product-card:hover {
+  border-color: var(--c-acc);
+  box-shadow: 0 18px 40px -12px var(--c-bg), var(--shadow);
+}
+[class*="card-"] .pill {
+  color: var(--c-acc);
+  background: var(--c-bg);
+  border-color: var(--c-bd);
+}
+[class*="card-"] .card-list li::marker {
+  color: var(--c-acc);
+}
