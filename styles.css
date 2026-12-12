@@ -809,3 +809,27 @@ body {
 [class*="card-"] .card-list li::marker {
   color: var(--c-acc);
 }
+
+/* Native Brand Accents for Hero Console */
+.hero-console[data-active="scrapecraft"]  { --c-acc: #818CF8; --c-bg: rgba(93, 95, 239, 0.14); --c-bd: rgba(93, 95, 239, 0.38); }
+.hero-console[data-active="sideinvoice"]  { --c-acc: #FBBF24; --c-bg: rgba(245, 158, 11, 0.13); --c-bd: rgba(245, 158, 11, 0.36); }
+.hero-console[data-active="ledgermint"]   { --c-acc: #38BDF8; --c-bg: rgba(56, 189, 248, 0.13); --c-bd: rgba(56, 189, 248, 0.36); }
+.hero-console[data-active="einvoicemint"] { --c-acc: #34D399; --c-bg: rgba(16, 185, 129, 0.13); --c-bd: rgba(16, 185, 129, 0.36); }
+.hero-console[data-active="invoiceflow"]  { --c-acc: #FB7185; --c-bg: rgba(244, 63, 94, 0.13);  --c-bd: rgba(244, 63, 94, 0.34); }
+.hero-console[data-active="leadpulse"]    { --c-acc: #C084FC; --c-bg: rgba(168, 85, 247, 0.13); --c-bd: rgba(168, 85, 247, 0.34); }
+
+.hero-console[data-active] {
+  border-color: var(--c-bd);
+  background: linear-gradient(180deg, var(--c-bg) 0%, var(--bg-card) 48%);
+  transition: border-color 220ms ease, background 220ms ease;
+}
+.hero-console[data-active] .console-tab.active {
+  background: var(--c-bg);
+  border-color: var(--c-bd);
+  color: var(--c-acc);
+}
+.hero-console[data-active] .console-badge {
+  color: var(--c-acc);
+  background: var(--c-bg);
+  border-color: var(--c-bd);
+}

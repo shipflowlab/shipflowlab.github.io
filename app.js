@@ -103,10 +103,13 @@
   const cPrimary = document.getElementById('cPrimary');
   const cSecondary = document.getElementById('cSecondary');
   const cLiveDemo = document.getElementById('cLiveDemo');
+  const heroConsole = document.getElementById('heroConsole');
 
   function selectSystem(key) {
     const sys = SYSTEMS[key];
     if (!sys) return;
+
+    if (heroConsole) heroConsole.setAttribute('data-active', key);
 
     tabs.forEach((btn) => {
       const active = btn.getAttribute('data-system') === key;
