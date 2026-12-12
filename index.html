@@ -41,8 +41,8 @@
       </nav>
 
       <div class="topbar-cta">
-        <a href="https://ledgermint.shipflowlab.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
-          Launch LedgerMint <span aria-hidden="true">&rarr;</span>
+        <a href="https://scrapecraft.shipflowlab.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          Try ScrapeCraft <span aria-hidden="true">&rarr;</span>
         </a>
       </div>
     </div>
@@ -55,24 +55,42 @@
         <div class="hero-copy">
           <div class="eyebrow">
             <span class="pulse-dot"></span>
-            <span>SHIPFLOWLAB.COM &mdash; ZERO SUBSCRIPTIONS</span>
+            <span>NEW RELEASE &mdash; SCRAPECRAFT CHROME EXTENSION</span>
           </div>
           <h1 class="hero-title">
-            Private financial tools &amp; <em>AI automation</em>.<br />
-            Built to ship. Priced once.
+            Scrape any website in <em>1 click</em>.<br />
+            Built local-first. Priced once.
           </h1>
           <p class="hero-sub">
-            We engineer browser-local financial utilities and n8n + Sheets/Notion revenue systems that run on your own stack &mdash; zero ShipFlow servers, zero SaaS subscriptions.
+            Meet <strong>ScrapeCraft by ShipFlow</strong> &mdash; Zero-Key Auto-Detect, 20 instant templates, Visual Element Picker &amp; $0 token pagination inside Chrome&rsquo;s Side Panel, alongside our suite of private financial &amp; AI tools.
           </p>
-          <div class="hero-actions">
-            <a href="#systems" class="btn btn-primary">Explore Flagship Systems</a>
-            <a href="https://ledgermint.shipflowlab.com" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
-              Try LedgerMint Free <span aria-hidden="true">&rarr;</span>
+          <div class="hero-actions" style="align-items:center;">
+            <a href="https://scrapecraft.shipflowlab.com" target="_blank" rel="noopener noreferrer" class="btn-cws">
+              <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <rect width="36" height="36" rx="7" fill="#E8EAED"/>
+                <rect x="13" y="4.5" width="10" height="3" rx="1.5" fill="#5D5FEF"/>
+                <clipPath id="cwsBagMain"><rect x="0" y="0" width="36" height="36" rx="7"/></clipPath>
+                <g clip-path="url(#cwsBagMain)">
+                  <circle cx="18" cy="24" r="11" fill="#FBBC05"/>
+                  <path d="M18 13C13.8 13 10.1 15.3 8.2 18.8L13.1 27.3C12.3 25.9 12.1 24.2 12.6 22.6C13.4 20.1 15.6 18.5 18 18.5H27.8C25.9 15.2 22.2 13 18 13Z" fill="#EA4335"/>
+                  <path d="M8.2 18.8C6.3 22.3 6.8 26.6 9.3 29.7C11.4 32.3 14.6 33.9 18 33.9L22.9 25.4C22.1 26.8 20.8 27.9 19.2 28.3C16.7 29 14.1 27.9 12.9 25.7L8.2 18.8Z" fill="#34A853"/>
+                  <circle cx="18" cy="24" r="5.6" fill="#FFFFFF"/>
+                  <circle cx="18" cy="24" r="4.3" fill="#4285F4"/>
+                </g>
+              </svg>
+              <span class="btn-cws-copy">
+                <span class="btn-cws-title">Add to Chrome</span>
+                <span class="btn-cws-sub">Free tier available</span>
+              </span>
             </a>
+            <a href="https://scrapecraft.shipflowlab.com/sidepanel.html" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              Try Live Sandbox <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="#systems" class="btn btn-secondary">All 6 Systems</a>
           </div>
           <div class="hero-metrics">
             <div class="metric">
-              <span class="metric-val">5</span>
+              <span class="metric-val">6</span>
               <span class="metric-lbl">Production Systems</span>
             </div>
             <div class="metric-sep"></div>
@@ -90,8 +108,10 @@
 
         <!-- Interactive Live System Switcher -->
         <aside class="hero-console" aria-label="Interactive System Preview">
-          <div class="console-tabs console-tabs-4" role="tablist" aria-label="Select ShipFlow System">
-            <button class="console-tab active" role="tab" aria-selected="true" data-system="ledgermint">LedgerMint</button>
+          <div class="console-tabs console-tabs-6" role="tablist" aria-label="Select ShipFlow System">
+            <button class="console-tab active" role="tab" aria-selected="true" data-system="scrapecraft">ScrapeCraft</button>
+            <button class="console-tab" role="tab" aria-selected="false" data-system="sideinvoice">SideInvoice</button>
+            <button class="console-tab" role="tab" aria-selected="false" data-system="ledgermint">LedgerMint</button>
             <button class="console-tab" role="tab" aria-selected="false" data-system="einvoicemint">E-Invoice Mint</button>
             <button class="console-tab" role="tab" aria-selected="false" data-system="invoiceflow">InvoiceFlow AI</button>
             <button class="console-tab" role="tab" aria-selected="false" data-system="leadpulse">LeadPulse AI</button>
@@ -99,21 +119,31 @@
 
           <div class="console-body" id="consoleCard">
             <div class="console-top">
-              <span class="console-badge" id="cBadge">LOCAL WEB APP</span>
-              <span class="console-price" id="cPrice">Free / $39 Pro</span>
+              <span class="console-badge" id="cBadge">CHROME EXTENSION</span>
+              <span class="console-price" id="cPrice">Free / $29 Once</span>
             </div>
-            <h2 class="console-title" id="cTitle">LedgerMint</h2>
+            <h2 class="console-title" id="cTitle">ScrapeCraft</h2>
             <p class="console-desc" id="cDesc">
-              Convert confidential bank statements (PDF, MT940 &amp; camt.053 XML) into clean CSV, multi-sheet Excel, QuickBooks, Xero, Sage, and JSON &mdash; 100% in your browser RAM with zero cloud uploads.
+              Turn any webpage, directory, or catalog into CSV, Excel (.xls), JSON, Google Sheets, or Notion Markdown in 1 click &mdash; Zero-Key Auto-Detect, 20 templates &amp; $0 token pagination.
             </p>
+            <div id="cLiveDemo" class="sc-live-strip">
+              <div class="sc-live-top">
+                <span>⚡ Auto-Detect • Page 18/25</span>
+                <strong>450 rows • $0.00 tokens</strong>
+              </div>
+              <div class="sc-live-track"><div class="sc-live-bar"></div></div>
+              <div class="sc-live-pills">
+                <span>✓ CSV</span><span>✓ Excel (.xls)</span><span>✓ Google Sheets</span><span>✓ Notion</span>
+              </div>
+            </div>
             <ul class="console-specs" id="cSpecs">
-              <li><span>Architecture</span><strong>100% Client-Side JS</strong></li>
-              <li><span>Formats</span><strong>US, CA, EU, UK</strong></li>
-              <li><span>Languages</span><strong>EN, FR, ES, DE, AR (RTL)</strong></li>
+              <li><span>Templates</span><strong>20 Built-In + Picker</strong></li>
+              <li><span>AI Mode</span><strong>Optional BYOK (Page 1)</strong></li>
+              <li><span>Pagination</span><strong>$0 Tokens (Pages 1–500)</strong></li>
             </ul>
             <div class="console-actions">
-              <a id="cPrimary" href="https://ledgermint.shipflowlab.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Launch Free App &rarr;</a>
-              <a id="cSecondary" href="https://shipflow.gumroad.com/l/ledgermint-pro" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Get Pro ($39)</a>
+              <a id="cPrimary" href="https://scrapecraft.shipflowlab.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Open ScrapeCraft &rarr;</a>
+              <a id="cSecondary" href="https://shipflow.gumroad.com/l/scrapecraft-pro" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Get Pro ($29)</a>
             </div>
           </div>
         </aside>
@@ -130,6 +160,27 @@
         </div>
 
         <div class="products-grid products-grid-4">
+          <!-- 0. ScrapeCraft -->
+          <article class="product-card featured reveal">
+            <div class="card-header">
+              <span class="pill pill-frost">NEW CHROME EXTENSION</span>
+              <span class="price-tag">Free &middot; $29 Pro</span>
+            </div>
+            <h3 class="card-title">ScrapeCraft</h3>
+            <p class="card-copy">
+              Scrape any website, directory, or product catalog from Chrome&rsquo;s Side Panel in 1 click. Zero-Key Auto-Detect, 20 built-in templates, Visual Picker &amp; $0 token pagination.
+            </p>
+            <ul class="card-list">
+              <li><strong>Smart Tools:</strong> Subpage email enrichment, Bulk URLs &amp; 1-click extractors</li>
+              <li><strong>Optional BYOK AI:</strong> Runs once on Page 1; Pages 2–500 cost $0 tokens</li>
+              <li><strong>5 Exports:</strong> CSV, Styled Excel (.xls), JSON, Google Sheets &amp; Notion</li>
+            </ul>
+            <div class="card-footer">
+              <a href="https://scrapecraft.shipflowlab.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Explore ScrapeCraft &rarr;</a>
+              <a href="https://shipflow.gumroad.com/l/scrapecraft-pro" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Unlock Pro ($29)</a>
+            </div>
+          </article>
+
           <!-- 1. LedgerMint -->
           <article class="product-card featured reveal">
             <div class="card-header">
@@ -300,6 +351,7 @@
         <span><strong>ShipFlow Lab</strong> &mdash; Private Financial Tools &amp; AI Automation</span>
       </div>
       <div class="footer-links">
+        <a href="https://scrapecraft.shipflowlab.com" target="_blank" rel="noopener noreferrer">ScrapeCraft</a>
         <a href="https://sideinvoice.shipflowlab.com" target="_blank" rel="noopener noreferrer">SideInvoice</a>
         <a href="https://ledgermint.shipflowlab.com" target="_blank" rel="noopener noreferrer">LedgerMint</a>
         <a href="https://einvoicemint.shipflowlab.com" target="_blank" rel="noopener noreferrer">E-Invoice Mint</a>

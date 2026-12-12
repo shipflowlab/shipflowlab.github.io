@@ -2,6 +2,36 @@
   'use strict';
 
   const SYSTEMS = {
+    scrapecraft: {
+      badge: 'CHROME EXTENSION',
+      price: 'Free / $29 Once',
+      title: 'ScrapeCraft',
+      desc: 'Turn any webpage, directory, or catalog into CSV, Excel (.xls), JSON, Google Sheets, or Notion Markdown in 1 click — Zero-Key Auto-Detect, 20 templates & $0 token pagination.',
+      specs: [
+        ['Templates', '20 Built-In + Picker'],
+        ['AI Mode', 'Optional BYOK (Page 1)'],
+        ['Pagination', '$0 Tokens (Pages 1–500)'],
+      ],
+      primaryText: 'Open ScrapeCraft \u2192',
+      primaryHref: 'https://scrapecraft.shipflowlab.com',
+      secondaryText: 'Get Pro ($29)',
+      secondaryHref: 'https://shipflow.gumroad.com/l/scrapecraft-pro',
+    },
+    sideinvoice: {
+      badge: 'CHROME EXTENSION',
+      price: 'Free / $9.99 Pro',
+      title: 'SideInvoice',
+      desc: 'Chrome Side-Panel Invoice Studio with Smart Paste v2, 5-language vector PDFs (EN/FR/DE/ES/RTL AR), and Quick Send via Gmail, WhatsApp & Telegram.',
+      specs: [
+        ['Architecture', '100% Local Storage'],
+        ['Languages', 'EN, FR, DE, ES, AR (RTL)'],
+        ['Quick Send', 'Gmail, WhatsApp, Telegram'],
+      ],
+      primaryText: 'Install in Chrome \u2192',
+      primaryHref: 'https://chromewebstore.google.com/detail/sideinvoice-%E2%80%94-side-panel/algjjbdelhfbgjilnekodpeeglfbohfj',
+      secondaryText: 'Get Pro ($9.99)',
+      secondaryHref: 'https://shipflow.gumroad.com/l/sideinvoice-pro',
+    },
     ledgermint: {
       badge: 'LOCAL WEB APP',
       price: 'Free / $39 Pro',
@@ -72,6 +102,7 @@
   const cSpecs = document.getElementById('cSpecs');
   const cPrimary = document.getElementById('cPrimary');
   const cSecondary = document.getElementById('cSecondary');
+  const cLiveDemo = document.getElementById('cLiveDemo');
 
   function selectSystem(key) {
     const sys = SYSTEMS[key];
@@ -82,6 +113,8 @@
       btn.classList.toggle('active', active);
       btn.setAttribute('aria-selected', active ? 'true' : 'false');
     });
+
+    if (cLiveDemo) cLiveDemo.hidden = key !== 'scrapecraft';
 
     cBadge.textContent = sys.badge;
     cPrice.textContent = sys.price;
