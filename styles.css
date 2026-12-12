@@ -188,7 +188,11 @@ body {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
   gap: 44px;
-  align-items: center;
+  align-items: start;
+}
+
+.hero-copy {
+  padding-top: 6px;
 }
 
 .eyebrow {
