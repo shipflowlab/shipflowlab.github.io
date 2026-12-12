@@ -764,4 +764,19 @@ body {
   0% { background-position: 0% 50%; }
   100% { background-position: 200% 50%; }
 }
-.sc-live-pills { display: flex; flex-wrap: wrap; gap: 6px; font-size: 10.5px; color: #A7F3D0; font-weight: 600; }
+.sc-live-pills { display: flex; flex-wrap: wrap; gap: 6px; font-size: 10.5px; color: #A7F3D0; font-weight: 600; margin-top: 8px; }
+.sc-live-rows { display: flex; flex-direction: column; gap: 4px; }
+.sc-live-row {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 8px;
+  align-items: center;
+  padding: 5px 8px;
+  border-radius: 7px;
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 11px;
+  color: #E2E8F0;
+}
+.sc-live-row strong { color: #34D399; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; }
+.sc-live-row em { font-style: normal; color: #A5B4FC; font-size: 10px; font-weight: 600; }
