@@ -834,14 +834,33 @@ body {
   border-color: var(--c-bd);
 }
 
+[class*="card-"] .btn-primary,
+.hero-console[data-active] .btn-primary {
+  background: var(--c-acc);
+  border-color: var(--c-acc);
+  color: #0B0F1A;
+  font-weight: 700;
+}
+[class*="card-"] .btn-primary:hover,
+.hero-console[data-active] .btn-primary:hover {
+  filter: brightness(1.08);
+  box-shadow: 0 8px 20px -6px var(--c-bd);
+}
+
+[class*="card-"] .btn-secondary,
+[class*="card-"] .btn-ghost,
 [class*="card-"] .btn.btn-pro,
+.hero-console[data-active] .btn-secondary,
 .hero-console[data-active] .btn.btn-pro {
   background: var(--c-bg);
   border-color: var(--c-bd);
   color: var(--c-acc);
-  font-weight: 700;
+  font-weight: 600;
 }
+[class*="card-"] .btn-secondary:hover,
+[class*="card-"] .btn-ghost:hover,
 [class*="card-"] .btn.btn-pro:hover,
+.hero-console[data-active] .btn-secondary:hover,
 .hero-console[data-active] .btn.btn-pro:hover {
   background: var(--c-acc);
   border-color: var(--c-acc);
