@@ -833,3 +833,17 @@ body {
   background: var(--c-bg);
   border-color: var(--c-bd);
 }
+
+[class*="card-"] .btn.btn-pro,
+.hero-console[data-active] .btn.btn-pro {
+  background: var(--c-bg);
+  border-color: var(--c-bd);
+  color: var(--c-acc);
+  font-weight: 700;
+}
+[class*="card-"] .btn.btn-pro:hover,
+.hero-console[data-active] .btn.btn-pro:hover {
+  background: var(--c-acc);
+  border-color: var(--c-acc);
+  color: #0B0F1A;
+}
